@@ -150,9 +150,9 @@ Feel free to use, modify, and share.
 
 ## Author
 
-**Yatin Singh**
+**Shaurya Veer Singh**
 IIIT Delhi 
-Contact: yatin23614@iiitd.ac.in
+Contact: shaurya23500@iiitd.ac.in
 
 =======
 # Pixelate
